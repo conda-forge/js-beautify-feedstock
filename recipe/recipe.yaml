@@ -1,5 +1,5 @@
 context:
-  version: "1.15.4"
+  version: "2.1.0"
 
 package:
   name: js-beautify
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://registry.npmjs.org/js-beautify/-/js-beautify-${{ version }}.tgz
-  sha256: 5feefb437c9467e789d179fc4cbc4f942008c05222f6b573a4f03ee41e31d9a6
+  sha256: e706f0efbdc4eb72e029ced72825151a552627ea4b7e8886ca1723bfd3643905
 
 build:
   number: 0
